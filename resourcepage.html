@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resource Page</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <style>
+        body {
+    font-family: 'Courier New', Courier, monospace;
+    background-color: #000;
+    color: #00FF00; /* Green */
+}
+
+header {
+    padding: 20px;
+    font-size: 2em;
+    border-bottom: 1px solid #00FF00;
+    position: relative;
+    height: 150px; /* Adjust height as needed */
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav {
+    text-align: center; /* Align content to the center */
+    background-color: black; /* Set background color to black */
+}
+
+nav ul {
+    list-style-type: none; /* Remove default list styles */
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline-block; /* Display list items horizontally */
+    margin: 0 10px; /* Add margin between list items */
+}
+
+nav ul li a {
+    color: #0f0; /* Set text color to white */
+    text-decoration: none; /* Remove underline from links */
+    padding: 5px 10px; /* Add padding for better clickability */
+    display: inline-block; /* Ensure proper spacing for padding */
+}
+
+header h1 {
+    margin: 0;
+    text-align: center;
+}
+.content {
+    padding: 20px;
+    margin: auto;
+    width: 80%;
+    padding-top: 20px;
+}
+.footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    overflow: hidden;    
+}
+.glow {
+    animation: glowing 1.5s infinite alternate;
+}
+@keyframes glowing {
+    0% {
+        text-shadow: 0 0 10px #00ff00, 0 0 20px #00ff00, 0 0 30px #00ff00;
+    }
+    100% {
+        text-shadow: 0 0 20px #00ff00, 0 0 40px #00ff00, 0 0 60px #00ff00;
+    }
+}
+#video-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1; /* Ensure the video stays behind other content */
+}
+  #content {
+    position: relative;
+    z-index: 1; /* Updated z-index to ensure content appears above the video */
+    text-align: center;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .dropdown {
+    position: relative;
+  }
+  
+  .dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: black;
+    min-width: 160px;
+    z-index: 1;
+  }
+  
+  .dropdown-content a {
+    color: #0f0;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+  }
+  
+  .dropdown-content a:hover {
+    background-color: black;
+  }
+  
+  .dropdown:hover .dropdown-content {
+    display: block;
+  }
+  
+  /* Style the "Services" button */
+  .dropbtn {
+    display: inline-block;
+    background-color: black;
+    color: #0f0;
+    text-align: center;
+    padding: 10px 16px;
+    text-decoration: none;
+  }
+  
+  .dropbtn:hover {
+    background-color: black;
+  }
+  .content ul li a{
+    color: #0f0
+  }
+    </style>
+    <header>
+        <h1 class="glow">Resource Page</h1>
+        <video id="video-background" autoplay loop muted>
+            <source src="bg.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+    </header>
+    <nav>
+      <ul>
+          <li><a href="home.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li class="dropdown">
+              <a href="services.html" class="dropbtn">Services</a>
+              <div class="dropdown-content">
+                <a href="penetrationtesting.html">Penetration Testing</a>
+                <a href="cybersecurityconsulting.html">Cybersecurity Consulting</a>
+                <a href="securecode.html">Secure Code</a>
+              </div>
+            </li>
+          <li><a href="community.html">Community Form</a></li>
+          <li><a href="resourcepage.html">Resource Page</a></li>
+          <li><a href="coding.html">Coding</a></li>
+          <li><a href="contact.html">Contact</a></li>
+      </ul>
+  </nav>
+    <section class="content">
+        <h2>Recommended Resources</h2>
+        <p>Explore these recommended resources to enhance your knowledge and skills in cybersecurity:</p>
+        <ul>
+            <li><a href="https://www.cybrary.it/" target="_blank">Cybrary</a> - Free cybersecurity training and certification courses.</li>
+            <li><a href="https://www.sans.org/" target="_blank">SANS Institute</a> - Offers cybersecurity training, certification, and research resources.</li>
+            <li><a href="https://www.securitytube.net/" target="_blank">SecurityTube</a> - Provides free security videos, courses, and tutorials.</li>
+            <li><a href="https://owasp.org/" target="_blank">OWASP</a> - Open Web Application Security Project offers tools, resources, and best practices for web application security.</li>
+            <li><a href="https://www.packetstormsecurity.com/" target="_blank">Packet Storm</a> - Comprehensive archive of security tools, exploits, and advisories.</li>
+        </ul>
+
+        <h2>Security Blogs and Websites</h2>
+        <p>Stay updated with the latest cybersecurity news, trends, and insights from these blogs and websites:</p>
+        <ul>
+            <li><a href="https://krebsonsecurity.com/" target="_blank">Krebs on Security</a> - Investigative journalist Brian Krebs covers cybersecurity news and analysis.</li>
+            <li><a href="https://www.darkreading.com/" target="_blank">Dark Reading</a> - Provides cybersecurity news, analysis, and insights for IT professionals.</li>
+            <li><a href="https://www.schneier.com/" target="_blank">Schneier on Security</a> - Security expert Bruce Schneier's blog offers insights on security, technology, and privacy.</li>
+            <li><a href="https://www.securityweek.com/" target="_blank">SecurityWeek</a> - Provides breaking cybersecurity news, analysis, and research.</li>
+            <li><a href="https://threatpost.com/" target="_blank">Threatpost</a> - Offers cybersecurity news, analysis, and insights on emerging threats.</li>
+        </ul>
+
+        <h2>Online Communities</h2>
+        <p>Engage with cybersecurity professionals and enthusiasts in these online communities:</p>
+        <ul>
+            <li><a href="https://www.reddit.com/r/netsec/" target="_blank">Reddit: r/netsec</a> - Subreddit for discussions on network security, vulnerability research, and hacking.</li>
+            <li><a href="https://forum.defcon.org/" target="_blank">DEF CON Forums</a> - Official forums for the DEF CON hacking conference community.</li>
+            <li><a href="https://www.linkedin.com/groups/47713/" target="_blank">LinkedIn Groups: Information Security Community</a> - Join discussions and network with cybersecurity professionals on LinkedIn.</li>
+            <li><a href="https://www.hackthissite.org/" target="_blank">Hack This Site!</a> - Online hacking and security community offering challenges and tutorials.</li>
+            <li><a href="https://www.hackforums.net/" target="_blank">Hack Forums</a> - Largest online hacking community, covering various hacking topics and tutorials.</li>
+        </ul>
+    </section>
+    <hr>
+    <footer>
+        <p>&copy; 2024 Your Company Name. All rights reserved.</p>
+    </footer>
+</body>
+</html>

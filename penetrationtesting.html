@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Penetration Testing</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<style>
+body {
+    font-family: 'Courier New', Courier, monospace;
+    background-color: #000;
+    color: #00FF00; /* Green */
+}
+
+header {
+    padding: 20px;
+    font-size: 30px;
+    border-bottom: 1px solid #00FF00;
+    position: relative;
+    height: 150px; /* Adjust height as needed */
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+    text-align: center;
+}
+
+nav {
+    text-align: center; /* Align content to the center */
+    background-color: black; /* Set background color to black */
+}
+
+nav ul {
+    list-style-type: none; /* Remove default list styles */
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline-block; /* Display list items horizontally */
+    margin: 0 10px; /* Add margin between list items */
+}
+
+nav ul li a {
+    color: #0f0; /* Set text color to white */
+    text-decoration: none; /* Remove underline from links */
+    padding: 10px 20px; /* Add padding for better clickability */
+    display: inline-block; /* Ensure proper spacing for padding */
+}
+
+
+.content {
+    padding: 20px;
+}
+
+.footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    overflow: hidden;    
+}
+.dropdown {
+    position: relative;
+  }
+  
+  .dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: black;
+    min-width: 160px;
+    z-index: 1;
+  }
+  
+  .dropdown-content a {
+    color: #0f0;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+  }
+  
+  .dropdown-content a:hover {
+    background-color: black;
+  }
+  
+  .dropdown:hover .dropdown-content {
+    display: block;
+  }
+  
+  /* Style the "Services" button */
+  .dropbtn {
+    display: inline-block;
+    background-color: black;
+    color: #0f0;
+    text-align: center;
+    padding: 10px 16px;
+    text-decoration: none;
+  }
+  
+  .dropbtn:hover {
+    background-color: #555;
+  }
+  #video-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1; /* Ensure the video stays behind other content */
+}
+  #content {
+    position: relative;
+    z-index: 1; /* Updated z-index to ensure content appears above the video */
+    text-align: center;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .glow {
+    animation: glowing 1.5s infinite alternate;
+}
+@keyframes glowing {
+    0% {
+        text-shadow: 0 0 10px #00ff00, 0 0 20px #00ff00, 0 0 30px #00ff00;
+    }
+    100% {
+        text-shadow: 0 0 20px #00ff00, 0 0 40px #00ff00, 0 0 60px #00ff00;
+    }
+}
+</style>
+<body>
+    <header>
+        <h1  class="glow">Penetration Testing</h1>
+        <video id="video-background" autoplay loop muted>
+            <source src="bg.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+    </header>
+    <nav>
+      <ul>
+          <li><a href="home.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li class="dropdown">
+              <a href="services.html" class="dropbtn">Services</a>
+              <div class="dropdown-content">
+                <a href="penetrationtesting.html">Penetration Testing</a>
+                <a href="cybersecurityconsulting.html">Cybersecurity Consulting</a>
+                <a href="securecode.html">Secure Code</a>
+              </div>
+            </li>
+          <li><a href="community.html">Community Form</a></li>
+          <li><a href="resourcepage.html">Resource Page</a></li>
+          <li><a href="coding.html">Coding</a></li>
+          <li><a href="contact.html">Contact</a></li>
+      </ul>
+  </nav>
+    <section class="content">
+        <h2>What is Penetration Testing?</h2>
+        <p>Penetration testing, often referred to as pen testing or ethical hacking, is a proactive security testing method used to identify and address vulnerabilities in computer systems, networks, and applications. It involves simulating real-world cyber attacks to assess the security posture of an organization and determine the effectiveness of its defense mechanisms.</p>
+        
+        <h2>Why Penetration Testing Matters</h2>
+        <p>Penetration testing plays a crucial role in modern cybersecurity practices. Here's why it's essential:</p>
+        <ul>
+            <li><strong>Identifying security weaknesses:</strong> By uncovering vulnerabilities before malicious actors do, organizations can take proactive measures to address them and strengthen their defenses.</li>
+            <li><strong>Protecting sensitive data:</strong> In today's data-driven world, protecting sensitive information is paramount. Penetration testing helps prevent data breaches and safeguard critical assets, such as customer data, intellectual property, and financial records.</li>
+            <li><strong>Meeting compliance requirements:</strong> Many regulatory standards, such as PCI DSS, HIPAA, and GDPR, mandate regular penetration testing as part of an organization's security compliance obligations. Penetration testing helps ensure that organizations adhere to these requirements and maintain regulatory compliance.</li>
+            <li><strong>Enhancing overall security posture:</strong> By conducting penetration tests regularly, organizations can improve their security posture, minimize security risks, and maintain trust and credibility with stakeholders, including customers, partners, and regulatory bodies.</li>
+        </ul>
+
+        <h2>Types of Penetration Testing</h2>
+        <p>Penetration testing can take various forms, depending on the specific needs and objectives of an organization. Here are some common types of penetration testing:</p>
+        <ul>
+            <li><strong>External Testing:</strong> Also known as network penetration testing, this type of testing assesses the security of external-facing systems, such as web applications, servers, and network devices, from the perspective of an external attacker.</li>
+            <li><strong>Internal Testing:</strong> Internal penetration testing evaluates the security controls and defenses within an organization's internal network, systems, and infrastructure. It helps identify vulnerabilities that may be exploited by insiders or attackers who have gained internal access.</li>
+            <li><strong>Blind Testing:</strong> Blind penetration testing involves conducting tests with limited or no prior knowledge of the target environment. This approach simulates the perspective of a malicious attacker and helps uncover vulnerabilities that may go undetected in a typical assessment.</li>
+            <li><strong>Double Blind Testing:</strong> Similar to blind testing, double-blind penetration testing is conducted without informing the internal security team. This approach assesses the organization's detection and response capabilities by simulating an attack scenario with no prior knowledge.</li>
+            <li><strong>Targeted Testing:</strong> Targeted penetration testing focuses on specific assets, systems, or applications within the organization. It allows organizations to assess the security posture of critical components and identify vulnerabilities that pose the greatest risk.</li>
+            <li><strong>Red Team Testing:</strong> Red team penetration testing involves simulating a real-world cyber attack scenario to test the organization's overall security posture, incident response capabilities, and resilience to advanced threats. This approach often includes a combination of technical testing, social engineering, and physical security assessments.</li>
+        </ul>
+
+        <h2>The Penetration Testing Process</h2>
+        <p>The penetration testing process typically consists of several phases:</p>
+        <ol>
+            <li><strong>Pre-engagement:</strong> Define the scope, objectives, and rules of engagement for the penetration test.</li>
+            <li><strong>Reconnaissance:</strong> Gather information about the target systems, networks, and applications to identify potential attack vectors.</li>
+            <li><strong>Scanning:</strong> Use automated tools and manual techniques to scan for vulnerabilities and weaknesses in the target environment.</li>
+            <li><strong>Exploitation:</strong> Attempt to exploit identified vulnerabilities to gain unauthorized access or escalate privileges.</li>
+            <li><strong>Post-exploitation:</strong> Assess the impact of successful exploits and determine the potential consequences for the organization.</li>
+            <li><strong>Reporting:</strong> Document findings, including identified vulnerabilities, exploitation techniques, and recommendations for remediation.</li>
+            <li><strong>Remediation:</strong> Work with the organization to address and mitigate identified vulnerabilities, weaknesses, and security gaps.</li>
+            <li><strong>Validation:</strong> Verify that remediation efforts have been successful and retest the systems to ensure they are secure.</li>
+        </ol>
+
+        <h2>Get Started with Penetration Testing</h2>
+        <p>Ready to secure your systems and protect your organization from cyber threats? Contact us to learn more about our comprehensive penetration testing services and how we can help safeguard your business-critical assets and sensitive information.</p>
+    </section>
+    <hr>
+    <footer>
+        <p>&copy; 2024 Your Company Name. All rights reserved.</p>
+    </footer>
+</body>
+</html>

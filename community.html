@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intel Hacking - Community Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <style>
+        .community-form {
+    background-color: #111;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 255, 0, 0.5);
+    max-width: 400px;
+    width: 100%;
+    margin: 20px auto; /* Adjust margin as needed */
+}
+
+.community-form h2 {
+    color: #0f0;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.community-form label {
+    color: #0f0;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.community-form input[type="text"],
+.community-form input[type="email"],
+.community-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+    border: 1px solid #0f0;
+    border-radius: 5px;
+    box-sizing: border-box;
+    background-color: #000;
+    color: #0f0;
+}
+
+.community-form textarea {
+    resize: vertical; /* Allow vertical resizing */
+}
+
+.community-form input[type="submit"] {
+    background-color: #0f0;
+    color: #000;
+    border: none;
+    padding: 15px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+    font-family: 'Courier New', Courier, monospace;
+    display: block; /* Center the submit button */
+    margin: 20px auto 0; /* Adjust margin as needed */
+}
+
+.community-form input[type="submit"]:hover {
+    background-color: #0a0;
+}
+
+    </style>
+    <header>
+        <h1 class="glow">COMMUNITY FORM!!</h1>
+        <video id="video-background" autoplay loop muted>
+            <source src="bg.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li class="dropdown">
+                <a href="services.html" class="dropbtn">Services</a>
+                <div class="dropdown-content">
+                  <a href="penetrationtesting.html">Penetration Testing</a>
+                  <a href="cybersecurityconsulting.html">Cybersecurity Consulting</a>
+                  <a href="securecode.html">Secure Code</a>
+                </div>
+              </li>
+            <li><a href="community.html">Community Form</a></li>
+            <li><a href="resourcepage.html">Resource Page</a></li>
+            <li><a href="coding.html">Coding</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <form id="communityForm" class="community-form">
+        <h2>Join Our Community</h2>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" placeholder="Your name" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Your email" required>
+
+        <label for="interests">Interests:</label>
+        <textarea id="interests" name="interests" rows="4" placeholder="Your interests" required></textarea>
+
+        <input type="submit" value="Join">
+    </form>
+
+    <footer>
+        <p>&copy; 2024 Hacker Homepage. All rights reserved.</p>
+    </footer>
+
+    <script>        document.getElementById("communityForm").addEventListener("submit", function(event){
+            event.preventDefault(); // Prevent default form submission
+            
+            // Redirect to home.html
+            window.location.href = "home.html";
+        });
+    </script>
+</body>
+</html>

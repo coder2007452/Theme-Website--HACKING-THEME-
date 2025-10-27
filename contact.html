@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Page</title>
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+    <header style="display: flex; justify-content: center; align-items: center;">
+        <h1 class="glow">CODING FOR HACKER!!</h1>
+        <video id="video-background" autoplay loop muted>
+            <source src="bg.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li class="dropdown">
+                <a href="services.html" class="dropbtn">Services</a>
+                <div class="dropdown-content">
+                  <a href="penetrationtesting.html">Penetration Testing</a>
+                  <a href="cybersecurityconsulting.html">Cybersecurity Consulting</a>
+                  <a href="securecode.html">Secure Code</a>
+                </div>
+              </li>
+            <li><a href="community.html">Community Form</a></li>
+            <li><a href="resourcepage.html">Resource Page</a></li>
+            <li><a href="coding.html">Coding</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+    <div class="container">
+        <form id="contactForm" class="form-container">
+            <input type="text" name="name" placeholder="Enter Your Name" class="hacking-input bg"><br>
+            <input type="email" name="email" placeholder="Enter Your Email" class="hacking-input bg"><br>
+            <textarea name="message" placeholder="Enter Your Message" class="hacking-input bg"></textarea><br>
+            <button type="submit" class="hacking-button">Submit</button>
+        </form>        
+    </div>
+
+    <div id="popup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup()">&times;</span>
+            <p>Your message has been submitted successfully!</p>
+        </div>
+    </div>
+
+    <script src="contact.js"></script>
+</body>
+</html>

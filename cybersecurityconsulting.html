@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cybersecurity Consulting</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<style>
+body {
+    font-family: 'Courier New', Courier, monospace;
+    background-color: #000;
+    color: #00FF00; /* Green */
+}
+
+header {
+    padding: 20px;
+    font-size: 25px;
+    border-bottom: 1px solid #00FF00;
+    position: relative;
+    height: 150px; /* Adjust height as needed */
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+    text-align: center;
+}
+
+nav {
+    text-align: center; /* Align content to the center */
+    background-color: black; /* Set background color to black */
+}
+
+nav ul {
+    list-style-type: none; /* Remove default list styles */
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline-block; /* Display list items horizontally */
+    margin: 0 10px; /* Add margin between list items */
+}
+
+nav ul li a {
+    color: #0f0; /* Set text color to white */
+    text-decoration: none; /* Remove underline from links */
+    padding: 10px 20px; /* Add padding for better clickability */
+    display: inline-block; /* Ensure proper spacing for padding */
+}
+
+.content {
+    padding: 20px;
+}
+
+.footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    overflow: hidden;    
+}
+#video-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1; /* Ensure the video stays behind other content */
+}
+  #content {
+    position: relative;
+    z-index: 1; /* Updated z-index to ensure content appears above the video */
+    text-align: center;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .dropdown {
+    position: relative;
+  }
+  
+  .dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: black;
+    min-width: 160px;
+    z-index: 1;
+  }
+  
+  .dropdown-content a {
+    color: #0f0;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+  }
+  
+  .dropdown-content a:hover {
+    background-color: black;
+  }
+  
+  .dropdown:hover .dropdown-content {
+    display: block;
+  }
+  
+  /* Style the "Services" button */
+  .dropbtn {
+    display: inline-block;
+    background-color: black;
+    color: #0f0;
+    text-align: center;
+    padding: 10px 16px;
+    text-decoration: none;
+  }
+  
+  .dropbtn:hover {
+    background-color: #555;
+  }
+  .glow {
+    animation: glowing 1.5s infinite alternate;
+}
+@keyframes glowing {
+    0% {
+        text-shadow: 0 0 10px #00ff00, 0 0 20px #00ff00, 0 0 30px #00ff00;
+    }
+    100% {
+        text-shadow: 0 0 20px #00ff00, 0 0 40px #00ff00, 0 0 60px #00ff00;
+    }
+}
+</style>
+<body>
+    <header>
+        <h1  class="glow">Cybersecurity Consulting</h1>
+        <video id="video-background" autoplay loop muted>
+            <source src="bg.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+    </header>
+    <nav>
+      <ul>
+          <li><a href="home.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li class="dropdown">
+              <a href="services.html" class="dropbtn">Services</a>
+              <div class="dropdown-content">
+                <a href="penetrationtesting.html">Penetration Testing</a>
+                <a href="cybersecurityconsulting.html">Cybersecurity Consulting</a>
+                <a href="securecode.html">Secure Code</a>
+              </div>
+            </li>
+          <li><a href="community.html">Community Form</a></li>
+          <li><a href="resourcepage.html">Resource Page</a></li>
+          <li><a href="coding.html">Coding</a></li>
+          <li><a href="contact.html">Contact</a></li>
+      </ul>
+  </nav>
+    <section class="content">
+        <h2>What is Cybersecurity Consulting?</h2>
+        <p>Cybersecurity consulting involves providing expert guidance and support to organizations in managing their cybersecurity risks, implementing effective security measures, and ensuring compliance with regulatory requirements. Cybersecurity consultants help organizations identify vulnerabilities, develop robust security strategies, and respond to security incidents.</p>
+        
+        <h2>Why Cybersecurity Consulting Matters</h2>
+        <p>With the increasing frequency and sophistication of cyber threats, cybersecurity consulting has become essential for organizations of all sizes and industries. Here's why it's important:</p>
+        <ul>
+            <li><strong>Risk management:</strong> Cybersecurity consultants help organizations identify, assess, and prioritize cybersecurity risks, allowing them to implement appropriate controls and mitigation strategies.</li>
+            <li><strong>Compliance:</strong> Many industries are subject to regulatory requirements regarding data protection and cybersecurity. Cybersecurity consultants assist organizations in achieving and maintaining compliance with relevant regulations, such as GDPR, HIPAA, and PCI DSS.</li>
+            <li><strong>Incident response:</strong> In the event of a security breach or incident, cybersecurity consultants provide guidance and support to help organizations respond effectively, minimize damage, and recover quickly.</li>
+            <li><strong>Technology expertise:</strong> Cybersecurity consultants possess deep knowledge and expertise in a wide range of cybersecurity technologies and tools, allowing them to recommend and implement the most effective solutions for their clients.</li>
+        </ul>
+
+        <h2>Our Cybersecurity Consulting Services</h2>
+        <p>We offer a comprehensive range of cybersecurity consulting services to help organizations protect their sensitive data, secure their networks and systems, and achieve their cybersecurity objectives:</p>
+        <ul>
+            <li><strong>Security risk assessment:</strong> We conduct thorough assessments of organizations' security posture, identifying vulnerabilities, weaknesses, and areas for improvement.</li>
+            <li><strong>Security strategy development:</strong> We work with organizations to develop tailored cybersecurity strategies aligned with their business goals, risk tolerance, and regulatory requirements.</li>
+            <li><strong>Security policy and procedure development:</strong> We assist organizations in creating robust security policies, procedures, and guidelines to ensure compliance and promote a culture of security awareness.</li>
+            <li><strong>Security awareness training:</strong> We provide customized training programs to educate employees about cybersecurity best practices, phishing awareness, and incident response procedures.</li>
+            <li><strong>Incident response planning:</strong> We help organizations develop incident response plans and procedures to effectively detect, respond to, and recover from security incidents.</li>
+            <li><strong>Security technology implementation:</strong> We assist organizations in selecting, deploying, and configuring security technologies, such as firewalls, intrusion detection systems, and endpoint protection solutions.</li>
+            <li><strong>Security compliance assistance:</strong> We support organizations in achieving and maintaining compliance with industry regulations and standards, providing guidance on regulatory requirements and audit preparation.</li>
+        </ul>
+
+        <h2>Get Started with Cybersecurity Consulting</h2>
+        <p>Ready to enhance your organization's cybersecurity posture and protect your critical assets? Contact us to learn more about our cybersecurity consulting services and how we can help you achieve your cybersecurity goals.</p>
+    </section>
+    <hr>
+    <footer>
+        <p>&copy; 2024 Your Company Name. All rights reserved.</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Code Review</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <style>
+        body {
+    font-family: 'Courier New', Courier, monospace;
+    background-color: #000;
+    color: #00FF00; /* Green */
+}
+
+header {
+    padding: 20px;
+    font-size: 2em;
+    border-bottom: 1px solid #00FF00;
+    position: relative;
+    height: 150px; /* Adjust height as needed */
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav {
+    text-align: center; /* Align content to the center */
+    background-color: black; /* Set background color to black */
+}
+
+nav ul {
+    list-style-type: none; /* Remove default list styles */
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline-block; /* Display list items horizontally */
+    margin: 0 10px; /* Add margin between list items */
+}
+
+nav ul li a {
+    color: #0f0; /* Set text color to white */
+    text-decoration: none; /* Remove underline from links */
+    padding: 10px 20px; /* Add padding for better clickability */
+    display: inline-block; /* Ensure proper spacing for padding */
+}
+.content {
+    padding: 20px;
+}
+
+.footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    overflow: hidden;    
+}
+#video-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1; /* Ensure the video stays behind other content */
+}
+  #content {
+    position: relative;
+    z-index: 1; /* Updated z-index to ensure content appears above the video */
+    text-align: center;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .dropdown {
+    position: relative;
+  }
+  
+  .dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: black;
+    min-width: 160px;
+    z-index: 1;
+  }
+  
+  .dropdown-content a {
+    color: #0f0;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+  }
+  
+  .dropdown-content a:hover {
+    background-color: black;
+  }
+  
+  .dropdown:hover .dropdown-content {
+    display: block;
+  }
+  
+  /* Style the "Services" button */
+  .dropbtn {
+    display: inline-block;
+    background-color: black;
+    color: #0f0;
+    text-align: center;
+    padding: 10px 16px;
+    text-decoration: none;
+  }
+  
+  .dropbtn:hover {
+    background-color: #555;
+  }
+  .glow {
+    animation: glowing 1.5s infinite alternate;
+}
+@keyframes glowing {
+    0% {
+        text-shadow: 0 0 10px #00ff00, 0 0 20px #00ff00, 0 0 30px #00ff00;
+    }
+    100% {
+        text-shadow: 0 0 20px #00ff00, 0 0 40px #00ff00, 0 0 60px #00ff00;
+    }
+}
+    </style>
+    <header>
+        <h1  class="glow">Secure Code Review</h1>
+        <video id="video-background" autoplay loop muted>
+            <source src="bg.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+    </header>
+    <nav>
+      <ul>
+          <li><a href="home.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li class="dropdown">
+              <a href="services.html" class="dropbtn">Services</a>
+              <div class="dropdown-content">
+                <a href="penetrationtesting.html">Penetration Testing</a>
+                <a href="cybersecurityconsulting.html">Cybersecurity Consulting</a>
+                <a href="securecode.html">Secure Code</a>
+              </div>
+            </li>
+          <li><a href="community.html">Community Form</a></li>
+          <li><a href="resourcepage.html">Resource Page</a></li>
+          <li><a href="coding.html">Coding</a></li>
+          <li><a href="contact.html">Contact</a></li>
+      </ul>
+  </nav>
+    <section class="content">
+        <h2>What is Secure Code Review?</h2>
+        <p>Secure code review is a systematic process for identifying and remediating security vulnerabilities in software code. It involves reviewing source code to identify potential security weaknesses, such as input validation flaws, authentication bypass vulnerabilities, and injection attacks, and recommending appropriate fixes to mitigate these risks.</p>
+        
+        <h2>Why Secure Code Review Matters</h2>
+        <p>Secure code review is an essential component of a comprehensive software security program. Here's why it's important:</p>
+        <ul>
+            <li><strong>Preventing security vulnerabilities:</strong> By identifying and fixing security vulnerabilities early in the development lifecycle, secure code review helps prevent security breaches and data breaches.</li>
+            <li><strong>Improving software quality:</strong> Secure code review helps improve the overall quality and reliability of software by identifying and fixing code defects, logic errors, and other issues that may affect performance and functionality.</li>
+            <li><strong>Reducing security risks:</strong> Secure code review reduces the risk of security incidents and data breaches by addressing vulnerabilities that could be exploited by attackers to compromise software systems and steal sensitive information.</li>
+            <li><strong>Compliance requirements:</strong> Many regulatory standards and industry guidelines require organizations to conduct secure code reviews as part of their software development and security assurance processes.</li>
+        </ul>
+
+        <h2>Our Secure Code Review Services</h2>
+        <p>We offer comprehensive secure code review services to help organizations identify and remediate security vulnerabilities in their software applications:</p>
+        <ul>
+            <li><strong>Static code analysis:</strong> We perform static code analysis to review source code for security vulnerabilities, using automated tools and manual techniques to identify potential risks and weaknesses.</li>
+            <li><strong>Manual code review:</strong> Our team of experienced security experts conducts manual code reviews to analyze code architecture, logic flows, and business logic for security flaws and vulnerabilities.</li>
+            <li><strong>Vulnerability assessment:</strong> We assess the severity and impact of identified vulnerabilities, prioritize them based on risk, and recommend appropriate remediation measures to address the security risks.</li>
+            <li><strong>Security best practices:</strong> We provide guidance and recommendations on security best practices, coding standards, and secure coding techniques to help developers write more secure and resilient code.</li>
+            <li><strong>Secure development lifecycle:</strong> We assist organizations in integrating secure code review into their software development lifecycle, ensuring that security is considered from the early stages of development.</li>
+            <li><strong>Training and awareness:</strong> We offer customized training programs and workshops to educate developers, architects, and project teams about secure coding practices, common vulnerabilities, and mitigation strategies.</li>
+        </ul>
+
+        <h2>Get Started with Secure Code Review</h2>
+        <p>Ready to enhance the security of your software applications and protect your critical assets? Contact us to learn more about our secure code review services and how we can help you identify and remediate security vulnerabilities in your software.</p>
+    </section>
+    <hr>
+    <footer>
+        <p>&copy; 2024 Your Company Name. All rights reserved.</p>
+    </footer>
+</body>
+</html>
